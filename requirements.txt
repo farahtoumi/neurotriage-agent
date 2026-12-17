@@ -1,0 +1,13 @@
+# Démo (obligatoire)
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pandas>=2.0
+pillow>=10.0
+streamlit>=1.40
+
+# Entraînement sur les vraies données RSNA (optionnel, de préférence sur Kaggle GPU)
+# torch>=2.2
+# torchvision>=0.17
+# pydicom>=2.4
+# scikit-learn>=1.3

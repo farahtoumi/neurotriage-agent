@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# Generated demo data (recreate with: python data/generate_demo.py)
+data/demo/
+# Trained weights and prepared RSNA images (too large for git)
+models/
+data/rsna_png/
+# Runtime outputs
+decisions_radiologue.json
+triage_results.json
